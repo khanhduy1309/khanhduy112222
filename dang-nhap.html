@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng Nhập</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="display: flex; justify-content: center; align-items: center; height: 100vh;">
+    <div style="background: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 400px;">
+        <h2 style="text-align: center; margin-bottom: 20px;">Đăng Nhập</h2>
+        <form id="login-form">
+            <div style="margin-bottom: 15px;">
+                <label>Email:</label>
+                <input type="email" id="login-email" required style="width: 100%; padding: 10px; margin-top: 5px;">
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label>Mật khẩu:</label>
+                <input type="password" id="login-password" required style="width: 100%; padding: 10px; margin-top: 5px;">
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Đăng Nhập</button>
+        </form>
+        <p style="text-align: center; margin-top: 15px;">Chưa có tài khoản? <a href="dang-ky.html">Đăng ký ngay</a></p>
+    </div>
+    <button id="google-login">
+    Đăng nhập Google
+</button>
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>

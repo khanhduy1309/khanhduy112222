@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ Hàng - DuyShop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo"><a href="index.html"><h1>DuyShop</h1></a></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="san-pham.html">Sản phẩm</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 40px; min-height: 60vh;">
+        <h2 class="section-title">Giỏ Hàng Của Bạn</h2>
+        <div id="cart-container" style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+            <p id="cart-message">Đang kiểm tra giỏ hàng...</p>
+            <ul id="cart-list" style="list-style: none; padding: 0;"></ul>
+            <div id="cart-total" style="text-align: right; margin-top: 20px; font-size: 1.2rem; font-weight: bold; display: none;">
+                Tổng cộng: <span id="total-price">0</span> VNĐ
+            </div>
+        </div>
+    </main>
+    <div id="cart-items"></div>
+    <script type="module" src="js/store.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
